@@ -1,0 +1,37 @@
+# pyproject.toml
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyscreenscraper"
+version = "0.1.0"
+authors = [
+  { name="Roberto Lobo", email="rhlobo+github@gmail.com" },
+]
+description = "A Python client and CLI for the ScreenScraper.fr API."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Games/Entertainment",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "requests",
+    "xmltodict",
+    "pydantic",
+    "click",
+    "pyyaml"
+]
+
+[project.urls]
+Homepage = "https://github.com/rhlobo/pyscreenscraper"
+Issues = "https://github.com/rhlobo/pyscreenscraper/issues"
+
+# This is the magic part that creates the command-line tool
+[project.scripts]
+pyscreenscraper = "pyscreenscraper.cli:cli"
